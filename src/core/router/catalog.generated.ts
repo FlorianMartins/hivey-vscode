@@ -1,13 +1,13 @@
 // GENERATED FILE — do not edit by hand.
 // Written by `npm run models` (scripts/update-models.mjs); a scheduled workflow commits the diff.
-// 459 priced models. Tuples: [id, name, vendor, context, $/M in, $/M out, $/M cached-in].
+// 451 priced models. Tuples: [id, name, vendor, context, $/M in, $/M out, $/M cached-in].
 //
 // A model that is absent from this table is reported as "unknown cost" rather than guessed: a
 // wrong price silently spends someone's budget.
 
 import type { Price } from "./pricing.js";
 
-export const GENERATED_AT = "2026-12-05";
+export const GENERATED_AT = "2026-12-06";
 
 export type ModelRow = [string, string, string, number, number, number, number];
 
@@ -95,7 +95,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["cohere/command-r-08-2024","Command R (08-2024)","cohere",128000,0.15,0.6,0],
   ["cohere/command-r-plus-08-2024","Command R+ (08-2024)","cohere",128000,2.5,10,0],
   ["cohere/command-r7b-12-2024","Command R7B (12-2024)","cohere",128000,0.0375,0.15,0],
-  ["deepseek/deepseek-chat","DeepSeek V3","deepseek",163840,0.2574,1.0287,0],
+  ["deepseek/deepseek-chat","DeepSeek V3","deepseek",163840,0.32,0.89,0],
   ["deepseek/deepseek-chat-v3-0324","DeepSeek V3 0324","deepseek",163840,0.25,1,0],
   ["deepseek/deepseek-chat-v3.1","DeepSeek V3.1","deepseek",163840,0.25,0.95,0.13],
   ["deepseek/deepseek-r1-0528","R1 0528","deepseek",163840,0.5,2.15,0.35],
@@ -103,10 +103,10 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["deepseek/deepseek-v3.2","DeepSeek V3.2","deepseek",163840,0.259,0.8,0.14],
   ["deepseek/deepseek-v3.2-exp","DeepSeek V3.2 Exp","deepseek",163840,0.27,0.41,0],
   ["deepseek/deepseek-v4-flash","DeepSeek V4 Flash 0423","deepseek",1048576,0.09,0.18,0.018],
-  ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.0458,0.27,0.035],
+  ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.06,0.18,0.015],
   ["deepseek/deepseek-v4-flash-0731:batch","DeepSeek V4 Flash 0731 (batch)","deepseek",1048576,0.048,0.144,0.012],
   ["deepseek/deepseek-v4-flash-vision-exp","DeepSeek V4 Flash Vision Exp","deepseek",1048576,0.2156,0.6468,0.0069],
-  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.4226,1.5356,0.23],
+  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.89,1.5069,0.2],
   ["deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1048576,0.1307,4.4,0.13],
   ["deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",1048576,0.0503,0.48,0.018],
   ["deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",1048576,0.02,0.2,0.001],
@@ -199,26 +199,21 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["minimax/minimax-m4","MiniMax M4","minimax",1000000,0.8,3.1,0.05],
   ["mistralai/codestral-2508","Codestral 2508","mistralai",256000,0.3,0.9,0.03],
   ["mistralai/codestral-2508:batch","Codestral 2508 (batch)","mistralai",256000,0.15,0.45,0.015],
-  ["mistralai/devstral-2512","Devstral 2 2512","mistralai",262144,0.4,2,0.04],
   ["mistralai/ministral-14b-2512","Ministral 3 14B 2512","mistralai",262144,0.2,0.2,0.02],
   ["mistralai/ministral-3b-2512","Ministral 3 3B 2512","mistralai",131072,0.1,0.1,0.01],
   ["mistralai/ministral-8b-2512","Ministral 3 8B 2512","mistralai",262144,0.15,0.15,0.015],
   ["mistralai/ministral-8b-2512:batch","Ministral 3 8B 2512 (batch)","mistralai",262144,0.075,0.075,0.0075],
-  ["mistralai/mistral-large","Mistral Large","mistralai",128000,2,6,0.2],
-  ["mistralai/mistral-large-2407","Mistral Large 2407","mistralai",131072,2,6,0.2],
   ["mistralai/mistral-large-2512","Mistral Large 3 2512","mistralai",262144,0.5,1.5,0.05],
   ["mistralai/mistral-large-2512:batch","Mistral Large 3 2512 (batch)","mistralai",262144,0.25,0.75,0.025],
   ["mistralai/mistral-large-4-0","Mistral Large 4","mistralai",1048576,0.7,2.1,0.07],
   ["mistralai/mistral-medium-3-5","Mistral Medium 3.5","mistralai",262144,1.5,7.5,0],
   ["mistralai/mistral-medium-3-5:batch","Mistral Medium 3.5 (batch)","mistralai",262144,0.75,3.75,0],
   ["mistralai/mistral-nemo","Mistral Nemo","mistralai",131072,0.029,0.03,0],
-  ["mistralai/mistral-saba","Saba","mistralai",32768,0.2,0.6,0.02],
   ["mistralai/mistral-small-24b-instruct-2501","Mistral Small 3","mistralai",32768,0.05,0.08,0],
   ["mistralai/mistral-small-2603","Mistral Small 4","mistralai",262144,0.15,0.6,0.015],
   ["mistralai/mistral-small-2603:batch","Mistral Small 4 (batch)","mistralai",262144,0.075,0.3,0.0075],
   ["mistralai/mistral-small-3.1-24b-instruct","Mistral Small 3.1 24B","mistralai",128000,0.351,0.555,0],
   ["mistralai/mistral-small-3.2-24b-instruct","Mistral Small 3.2 24B","mistralai",256000,0.075,0.2,0],
-  ["mistralai/mixtral-8x22b-instruct","Mixtral 8x22B Instruct","mistralai",65536,2,6,0.2],
   ["mistralai/pixtral-large-2502","Pixtral Large 2502","mistralai",128000,2,6,0],
   ["mistralai/voxtral-small-24b-2507","Voxtral Small 24B 2507","mistralai",32768,0.1,0.3,0.01],
   ["moonshotai/kimi-k2.5","Kimi K2.5","moonshotai",262144,0.5,2.5,0.15],
@@ -226,7 +221,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["moonshotai/kimi-k2.7-code","Kimi K2.7 Code","moonshotai",262144,0.63,3.5,0.15],
   ["moonshotai/kimi-k3","Kimi K3","moonshotai",1048576,0.192,15.9,0.182],
   ["moonshotai/kimi-k3:batch","Kimi K3 (batch)","moonshotai",1048576,2.28,11.4,0.228],
-  ["moonshotai/kimi-k3.1-pro","Kimi K3.1 Pro","moonshotai",1048576,0.253,8.8,0.18],
+  ["moonshotai/kimi-k3.1-pro","Kimi K3.1 Pro","moonshotai",1048576,0.253,8.1,0.18],
   ["moonshotai/kimi-k3.1-pro:batch","Kimi K3.1 Pro (batch)","moonshotai",1048576,0.372,5.583,0.1],
   ["morph/morph-v3-fast","Morph V3 Fast","morph",262144,0.8,1.2,0],
   ["morph/morph-v3-fast:batch","Morph V3 Fast (batch)","morph",81920,0.4,0.6,0],
@@ -243,9 +238,6 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["nvidia/nemotron-3.5-lightning:free","Nemotron 3.5 Lightning (free)","nvidia",1000000,0,0,0],
   ["nvidia/nemotron-3.5-super-vl","Nemotron 3.5 Super VL","nvidia",1048576,0.15,0.47,0.02],
   ["nvidia/nemotron-3.5-super-vl:free","Nemotron 3.5 Super VL (free)","nvidia",1000000,0,0,0],
-  ["openai/gpt-3.5-turbo-0613","GPT-3.5 Turbo (older v0613)","openai",4095,1,2,0],
-  ["openai/gpt-3.5-turbo-16k","GPT-3.5 Turbo 16k","openai",16385,3,4,0],
-  ["openai/gpt-4","GPT-4","openai",8191,30,60,0],
   ["openai/gpt-4.1","GPT-4.1","openai",1047576,2,8,0.5],
   ["openai/gpt-4.1-mini","GPT-4.1 Mini","openai",1047576,0.4,1.6,0.1],
   ["openai/gpt-4.1-mini:batch","GPT-4.1 Mini (batch)","openai",1047576,0.2,0.8,0.05],
@@ -339,7 +331,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["openai/gpt-chat-latest","GPT Chat Latest","openai",400000,5,30,0.5],
   ["openai/gpt-oss-120b","gpt-oss-120b","openai",131072,0.09,0.36,0],
   ["openai/gpt-oss-120b:batch","gpt-oss-120b (batch)","openai",131072,0.0296,0.136,0],
-  ["openai/gpt-oss-20b","gpt-oss-20b","openai",131072,0.17,0.36,0.09],
+  ["openai/gpt-oss-20b","gpt-oss-20b","openai",131072,0.03,0.13,0.03],
   ["openai/gpt-oss-20b:batch","gpt-oss-20b (batch)","openai",131072,0.024,0.112,0],
   ["openai/gpt-oss-safeguard-20b","gpt-oss-safeguard-20b","openai",131072,0.17,0.36,0.09],
   ["openai/o3","o3","openai",200000,2,8,0.5],
@@ -377,12 +369,12 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3.5-27b","Qwen3.5-27B","qwen",262144,0.26,2.6,0],
   ["qwen/qwen3.5-35b-a3b","Qwen3.5-35B-A3B","qwen",262144,0.14,1,0.05],
   ["qwen/qwen3.5-397b-a17b","Qwen3.5 397B A17B","qwen",262144,0.5,3.6,0.3],
-  ["qwen/qwen3.5-9b","Qwen3.5-9B","qwen",262144,0.083,0.122,0.075],
+  ["qwen/qwen3.5-9b","Qwen3.5-9B","qwen",262144,0.085,0.125,0.0765],
   ["qwen/qwen3.5-flash-02-23","Qwen3.5-Flash","qwen",1000000,0.065,0.26,0],
   ["qwen/qwen3.5-plus-02-15","Qwen3.5 Plus 2026-02-15","qwen",1000000,0.26,1.56,0],
   ["qwen/qwen3.5-plus-20260420","Qwen3.5 Plus 2026-04-20","qwen",1000000,0.3,1.8,0],
   ["qwen/qwen3.6-27b","Qwen3.6 27B","qwen",262144,0.25,2,0.025],
-  ["qwen/qwen3.6-35b-a3b","Qwen3.6 35B A3B","qwen",262144,0.109,0.815,0.098],
+  ["qwen/qwen3.6-35b-a3b","Qwen3.6 35B A3B","qwen",262144,0.113,0.85,0.102],
   ["qwen/qwen3.6-flash","Qwen3.6 Flash","qwen",1000000,0.1875,1.125,0],
   ["qwen/qwen3.6-plus","Qwen3.6 Plus","qwen",1000000,0.325,1.95,0],
   ["qwen/qwen3.7-flash","Qwen3.7 Flash","qwen",1000000,0.03,0.13,0.006],
