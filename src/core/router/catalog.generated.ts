@@ -7,7 +7,7 @@
 
 import type { Price } from "./pricing.js";
 
-export const GENERATED_AT = "2026-12-12";
+export const GENERATED_AT = "2026-12-13";
 
 export type ModelRow = [string, string, string, number, number, number, number];
 
@@ -44,7 +44,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["aion-labs/aion-3.5-mini","Aion 3.5 Mini","aion-labs",262144,0.7,1.4,0.18],
   ["aion-labs/aion-rp-llama-3.1-8b","Aion-RP 1.0 (8B)","aion-labs",32768,0.8,1.6,0],
   ["amazon/ergo-1.0","Amazon Ergo","amazon",1048576,1,3,0.03],
-  ["amazon/ergo-1.0:tee","Amazon Ergo (TEE)","amazon",1048576,0.765,2.385,0.0256],
+  ["amazon/ergo-1.0:tee","Amazon Ergo (TEE)","amazon",1048576,0.6375,1.9875,0.0214],
   ["amazon/nova-2-lite-v1","Nova 2 Lite","amazon",1000000,0.33,2.75,0],
   ["amazon/nova-lite-v1","Nova Lite 1.0","amazon",300000,0.06,0.24,0],
   ["amazon/nova-micro-v1","Nova Micro 1.0","amazon",128000,0.035,0.14,0],
@@ -106,7 +106,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.06,0.18,0.015],
   ["deepseek/deepseek-v4-flash-0731:batch","DeepSeek V4 Flash 0731 (batch)","deepseek",1048576,0.048,0.144,0.012],
   ["deepseek/deepseek-v4-flash-vision-exp","DeepSeek V4 Flash Vision Exp","deepseek",1048576,0.2156,0.6468,0.0069],
-  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.2587,1.5791,0.24],
+  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.89,1.5069,0.2],
   ["deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1048576,0.55,2,0.3],
   ["deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",1048576,0.05,0.48,0.018],
   ["deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",1048576,0.15,0.6,0.003],
@@ -226,7 +226,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["moonshotai/kimi-k2.5","Kimi K2.5","moonshotai",262144,0.5,2.5,0.15],
   ["moonshotai/kimi-k2.6","Kimi K2.6","moonshotai",262144,0.65,3.41,0.15],
   ["moonshotai/kimi-k2.7-code","Kimi K2.7 Code","moonshotai",262144,0.63,3.5,0.15],
-  ["moonshotai/kimi-k3","Kimi K3","moonshotai",1048576,0.192,15.9,0.182],
+  ["moonshotai/kimi-k3","Kimi K3","moonshotai",1048576,1.5,7.5,0.15],
   ["moonshotai/kimi-k3:batch","Kimi K3 (batch)","moonshotai",1048576,2.28,11.4,0.228],
   ["moonshotai/kimi-k3.1-pro","Kimi K3.1 Pro","moonshotai",1048576,0.253,8.1,0.18],
   ["moonshotai/kimi-k3.1-pro:batch","Kimi K3.1 Pro (batch)","moonshotai",1048576,0.372,5.583,0.1],
@@ -361,7 +361,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3-coder-flash","Qwen3 Coder Flash","qwen",1000000,0.195,0.975,0.039],
   ["qwen/qwen3-coder-next","Qwen3 Coder Next","qwen",262144,0.12,0.8,0.07],
   ["qwen/qwen3-next-80b-a3b-instruct","Qwen3 Next 80B A3B Instruct","qwen",262144,0.09,1.1,0],
-  ["qwen/qwen3-vl-235b-a22b-instruct","Qwen3 VL 235B A22B Instruct","qwen",262144,0.21,1.9,0.1],
+  ["qwen/qwen3-vl-235b-a22b-instruct","Qwen3 VL 235B A22B Instruct","qwen",262144,0.2,0.88,0.11],
   ["qwen/qwen3-vl-30b-a3b-instruct","Qwen3 VL 30B A3B Instruct","qwen",262144,0.15,0.6,0],
   ["qwen/qwen3-vl-8b-instruct","Qwen3 VL 8B Instruct","qwen",262144,0.25,0.75,0.12],
   ["qwen/qwen3.5-122b-a10b","Qwen3.5-122B-A10B","qwen",262144,0.26,2.08,0],
@@ -375,7 +375,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3.5-plus-20260420","Qwen3.5 Plus 2026-04-20","qwen",1000000,0.3,1.8,0],
   ["qwen/qwen3.6-27b","Qwen3.6 27B","qwen",262144,0.249,2.43,0.0946],
   ["qwen/qwen3.6-27b:tee","Qwen3.6 27B (TEE)","qwen",262144,0.249,2.43,0.0946],
-  ["qwen/qwen3.6-35b-a3b","Qwen3.6 35B A3B","qwen",262144,0.116,0.869,0.104],
+  ["qwen/qwen3.6-35b-a3b","Qwen3.6 35B A3B","qwen",262144,0.117,0.878,0.105],
   ["qwen/qwen3.6-flash","Qwen3.6 Flash","qwen",1000000,0.1875,1.125,0],
   ["qwen/qwen3.6-plus","Qwen3.6 Plus","qwen",1000000,0.325,1.95,0],
   ["qwen/qwen3.7-flash","Qwen3.7 Flash","qwen",1000000,0.03,0.13,0.006],
@@ -383,7 +383,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3.7-plus","Qwen3.7 Plus","qwen",1000000,0.2208,0.8808,0.0448],
   ["qwen/qwen3.7-plus:batch","Qwen3.7 Plus (batch)","qwen",262144,0.23,0.92,0],
   ["qwen/qwen3.8-2.4t-a95b","Qwen3.8 2.4T A95B","qwen",1000000,2,6,0.25],
-  ["qwen/qwen3.8-27b","Qwen3.8 27B","qwen",1024000,0.04,1.35,0.018],
+  ["qwen/qwen3.8-27b","Qwen3.8 27B","qwen",1024000,0.06,1.96,0.059],
   ["qwen/qwen3.8-27b:batch","Qwen3.8 27B (batch)","qwen",262144,0.16,2,0.04],
   ["qwen/qwen3.8-27b:tee","Qwen3.8 27B (TEE)","qwen",262144,0.06,1.25,0.0163],
   ["qwen/qwen3.8-flash","Qwen3.8 Flash","qwen",1000000,0.15,0.47,0.016],
@@ -392,7 +392,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3.8-max-prime","Qwen3.8 Max Prime","qwen",1000000,4,12,0.5],
   ["qwen/qwen3.8-omni-flash","Qwen3.8 Omni Flash","qwen",1000000,0.15,0.47,0.016],
   ["qwen/qwen4-35b-a3b","Qwen4 35B A3B","qwen",1048576,0.024,0.144,0.0012],
-  ["qwen/qwen4-35b-a3b:tee","Qwen4 35B A3B (TEE)","qwen",1048576,0.039,0.29,0.0029],
+  ["qwen/qwen4-35b-a3b:tee","Qwen4 35B A3B (TEE)","qwen",1048576,0.029,0.175,0.0014],
   ["qwen/qwen4-max","Qwen4 Max","qwen",1000000,1.425,4.275,0.0713],
   ["radixark/daisyrose-27b","DaisyRose 27B","radixark",262144,0.15,1.875,0.0375],
   ["recursive/flint-v1.1:free","Flint 1.1 (free)","recursive",262144,0,0,0],
@@ -449,13 +449,13 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["z-ai/glm-4.5v","GLM 4.5V","z-ai",65536,0.6,1.8,0.11],
   ["z-ai/glm-4.6","GLM 4.6","z-ai",202752,0.5,2,0.1],
   ["z-ai/glm-4.6v","GLM 4.6V","z-ai",131072,0.3,0.9,0.05],
-  ["z-ai/glm-4.7","GLM 4.7","z-ai",202752,0.4,1.75,0.08],
+  ["z-ai/glm-4.7","GLM 4.7","z-ai",202752,0.6,2.2,0.11],
   ["z-ai/glm-4.7-flash","GLM 4.7 Flash","z-ai",131072,0.0605,0.4,0],
   ["z-ai/glm-5","GLM 5","z-ai",204800,1,3.2,0.2],
   ["z-ai/glm-5-turbo","GLM 5 Turbo","z-ai",202752,1.2,4,0.24],
   ["z-ai/glm-5.1","GLM 5.1","z-ai",204800,0.9394,2.9524,0.1745],
   ["z-ai/glm-5.1:tee","GLM 5.1 (TEE)","z-ai",202752,0.94,2.95,0.1701],
-  ["z-ai/glm-5.2","GLM 5.2","z-ai",1048576,0.007,5.8,0.006],
+  ["z-ai/glm-5.2","GLM 5.2","z-ai",1048576,0.62,2.42,0.14],
   ["z-ai/glm-5.3","GLM 5.3","z-ai",1048576,0.0697,1.4,0.0689],
   ["z-ai/glm-5.3-flash","GLM 5.3 Flash","z-ai",1048576,0.074,0.24,0.02],
   ["z-ai/glm-5.3-flash:batch","GLM 5.3 Flash (batch)","z-ai",1048576,0.023,0.068,0.009],
