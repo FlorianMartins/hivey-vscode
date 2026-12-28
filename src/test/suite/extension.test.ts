@@ -277,7 +277,7 @@ suite("Hivey Code", () => {
     await vscode.window.showTextDocument(doc);
     const range = new vscode.Range(0, 0, 2, 1);
 
-    const actions = await vscode.commands.executeCommand<vscode.CodeAction[]>("vscode.executeCodeActionProvider", doc.uri, range);
+    const actions = await codeActions(doc.uri, range);
     const ours = (actions ?? []).filter((a) => a.command?.command?.startsWith("hiveyCode."));
     const commands = ours.map((a) => a.command!.command);
 
@@ -804,7 +804,7 @@ suite("Hivey Code", () => {
     const range = new vscode.Range(0, 0, 0, 5);
     collection.set(doc.uri, [new vscode.Diagnostic(range, "quelque chose ne va pas", vscode.DiagnosticSeverity.Error)]);
 
-    const actions = await vscode.commands.executeCommand<vscode.CodeAction[]>("vscode.executeCodeActionProvider", doc.uri, range);
+    const actions = await codeActions(doc.uri, range);
     const titles = (actions ?? []).map((a) => a.title);
     // The title is translated, so match on the product name rather than on one language's wording.
     assert.ok(
@@ -1166,11 +1166,7 @@ suite("Hivey Code", () => {
       assert.equal(found[0]!.range.start.line, 4, "the hint is not on the line it is about");
 
       // The quick fix that takes it, and the effect of taking it.
-      const actions = (await vscode.commands.executeCommand<vscode.CodeAction[]>(
-        "vscode.executeCodeActionProvider",
-        doc.uri,
-        found[0]!.range,
-      )) ?? [];
+      const actions = (await codeActions(doc.uri, found[0]!.range)) ?? [];
       assert.ok(
         actions.some((a) => a.command?.command === "hiveyCode.applyNextEdit"),
         `no way to apply it: ${actions.map((a) => a.title).join(" | ")}`,
@@ -2890,6 +2886,26 @@ suite("Screenshot", () => {
     360_000,
   );
 });
+
+/**
+ * The code actions on a range, asked the way the editor asks.
+ *
+ * The editor asks too — its own lightbulb, as soon as a document is shown — and a request that
+ * arrives while ours is in flight cancels ours: "Canceled", about one run in three on a loaded
+ * runner, with nothing wrong in the provider. Asked again once the editor has settled, the answer
+ * comes. Any other error, or a third cancellation in a row, still fails the test.
+ */
+async function codeActions(uri: vscode.Uri, range: vscode.Range): Promise<vscode.CodeAction[] | undefined> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await vscode.commands.executeCommand<vscode.CodeAction[]>("vscode.executeCodeActionProvider", uri, range);
+    } catch (err) {
+      const canceled = err instanceof Error && (err.name === "Canceled" || err.message === "Canceled");
+      if (!canceled || attempt === 3) throw err;
+      await delay(250 * attempt);
+    }
+  }
+}
 
 function delay(ms: number): Promise<void> {
   return new Promise((r) => setTimeout(r, ms));
