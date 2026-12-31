@@ -7,7 +7,7 @@
 
 import type { Price } from "./pricing.js";
 
-export const GENERATED_AT = "2026-12-30";
+export const GENERATED_AT = "2026-12-31";
 
 export type ModelRow = [string, string, string, number, number, number, number];
 
@@ -47,7 +47,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["aion-labs/aion-3.5-mini","Aion 3.5 Mini","aion-labs",262144,0.7,1.4,0.18],
   ["aion-labs/aion-rp-llama-3.1-8b","Aion-RP 1.0 (8B)","aion-labs",32768,0.8,1.6,0],
   ["amazon/ergo-1.0","Amazon Ergo","amazon",1048576,1,3,0.03],
-  ["amazon/ergo-1.0:batch","Amazon Ergo (batch)","amazon",1048576,0.467,1.366,0.015],
+  ["amazon/ergo-1.0:batch","Amazon Ergo (batch)","amazon",1048576,0.5,1.498,0.015],
   ["amazon/ergo-1.0:tee","Amazon Ergo (TEE)","amazon",1048576,1.6,5.05,0.0544],
   ["amazon/nova-2-lite-v1","Nova 2 Lite","amazon",1000000,0.33,2.75,0],
   ["amazon/nova-lite-v1","Nova Lite 1.0","amazon",300000,0.06,0.24,0],
@@ -114,9 +114,9 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.06,0.18,0.015],
   ["deepseek/deepseek-v4-flash-0731:batch","DeepSeek V4 Flash 0731 (batch)","deepseek",1048576,0.048,0.144,0.012],
   ["deepseek/deepseek-v4-flash-vision-exp","DeepSeek V4 Flash Vision Exp","deepseek",1048576,0.2156,0.6468,0.0069],
-  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.89,1.5069,0.2],
+  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,1.3,2.6,0.1],
   ["deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1048576,1.32,3.96,0.044],
-  ["deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",1048576,0.05,0.24,0.018],
+  ["deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",1048576,0.05,0.24,0.024],
   ["deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",1048576,0.04,0.3,0.0111],
   ["deepseek/deepseek-v4.1-flash-1017:batch","DeepSeek V4.1 Flash 1017 (batch)","deepseek",1048576,0.035,0.149,0.0029],
   ["deepseek/deepseek-v4.1-flash-1017:tee","DeepSeek V4.1 Flash 1017 (TEE)","deepseek",1048576,0.3,1.2,0.006],
@@ -168,11 +168,11 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["google/gemma-2-27b-it","Gemma 2 27B","google",8192,0.65,0.65,0],
   ["google/gemma-3-12b-it","Gemma 3 12B","google",131072,0.05,0.15,0],
   ["google/gemma-3-27b-it","Gemma 3 27B","google",131072,0.08,0.45,0.04],
-  ["google/gemma-3-4b-it","Gemma 3 4B","google",131072,0.05,0.1,0],
-  ["google/gemma-4-26b-a4b-it","Gemma 4 26B A4B ","google",262144,0.075,0.225,0.0375],
+  ["google/gemma-3-4b-it","Gemma 3 4B","google",131072,0.04,0.05,0.02],
+  ["google/gemma-4-26b-a4b-it","Gemma 4 26B A4B ","google",262144,0.0455,0.221,0.0227],
   ["google/gemma-4-26b-a4b-it:free","Gemma 4 26B A4B  (free)","google",262144,0,0,0],
   ["google/gemma-4-26b-a4b-it:tee","Gemma 4 26B A4B  (TEE)","google",262144,0.032,0.117,0.0086],
-  ["google/gemma-4-31b-it","Gemma 4 31B","google",262144,0.079,0.132,0.039],
+  ["google/gemma-4-31b-it","Gemma 4 31B","google",262144,0.076,0.127,0.038],
   ["google/gemma-4-31b-it:free","Gemma 4 31B (free)","google",262144,0,0,0],
   ["google/gemma-4-31b-it:tee","Gemma 4 31B (TEE)","google",262144,0.095,0.29,0.0561],
   ["gryphe/mythomax-l2-13b","MythoMax 13B","gryphe",4096,0.08,0.11,0],
@@ -346,10 +346,10 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["openai/gpt-audio-mini","GPT Audio Mini","openai",128000,0.6,2.4,0],
   ["openai/gpt-chat-latest","GPT Chat Latest","openai",400000,5,30,0.5],
   ["openai/gpt-oss-120b","gpt-oss-120b","openai",131072,0.09,0.36,0],
-  ["openai/gpt-oss-120b:batch","gpt-oss-120b (batch)","openai",131072,0.0296,0.136,0],
+  ["openai/gpt-oss-120b:batch","gpt-oss-120b (batch)","openai",131072,0.0296,0.136,0.0148],
   ["openai/gpt-oss-120b:tee","gpt-oss-120b (TEE)","openai",131072,0.12,0.5,0.042],
   ["openai/gpt-oss-20b","gpt-oss-20b","openai",131072,0.03,0.13,0.03],
-  ["openai/gpt-oss-20b:batch","gpt-oss-20b (batch)","openai",131072,0.024,0.112,0],
+  ["openai/gpt-oss-20b:batch","gpt-oss-20b (batch)","openai",131072,0.024,0.112,0.012],
   ["openai/gpt-oss-safeguard-20b","gpt-oss-safeguard-20b","openai",131072,0.17,0.36,0.09],
   ["particle-ai/particle-1","Particle-1","particle-ai",1048576,0.07,0.5,0.03],
   ["particle-ai/particle-1:free","Particle-1 (free)","particle-ai",1048576,0,0,0],
@@ -371,7 +371,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3-14b","Qwen3 14B","qwen",40960,0.12,0.24,0],
   ["qwen/qwen3-235b-a22b-2507","Qwen3 235B A22B Instruct 2507","qwen",262144,0.09,0.55,0],
   ["qwen/qwen3-30b-a3b","Qwen3 30B A3B","qwen",40960,0.12,0.5,0],
-  ["qwen/qwen3-30b-a3b-instruct-2507","Qwen3 30B A3B Instruct 2507","qwen",262144,0.09,0.3,0],
+  ["qwen/qwen3-30b-a3b-instruct-2507","Qwen3 30B A3B Instruct 2507","qwen",262144,0.1,0.32,0.05],
   ["qwen/qwen3-30b-a3b-instruct-2507:tee","Qwen3 30B A3B Instruct 2507 (TEE)","qwen",262144,0.1,0.32,0.05],
   ["qwen/qwen3-32b","Qwen3 32B","qwen",131072,0.08,0.28,0],
   ["qwen/qwen3-coder","Qwen3 Coder 480B A35B","qwen",262144,0.3,1,0.1],
@@ -404,7 +404,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen3.7-plus:batch","Qwen3.7 Plus (batch)","qwen",262144,0.23,0.92,0],
   ["qwen/qwen3.8-2.4t-a95b","Qwen3.8 2.4T A95B","qwen",1000000,2,6,0.25],
   ["qwen/qwen3.8-27b","Qwen3.8 27B","qwen",1024000,0.06,1.96,0.059],
-  ["qwen/qwen3.8-27b:batch","Qwen3.8 27B (batch)","qwen",262144,0.16,2,0.04],
+  ["qwen/qwen3.8-27b:batch","Qwen3.8 27B (batch)","qwen",262144,0.12,1.5,0.03],
   ["qwen/qwen3.8-27b:tee","Qwen3.8 27B (TEE)","qwen",262144,0.04,1.25,0.0163],
   ["qwen/qwen3.8-flash","Qwen3.8 Flash","qwen",1000000,0.15,0.47,0.016],
   ["qwen/qwen3.8-max-0902","Qwen3.8 Max (0902)","qwen",1000000,2,6,0.25],
